@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-100 p-8">
+
+  <div class="max-w-xl mx-auto bg-white p-6 rounded shadow">
+
+    <div class="flex justify-between items-center mb-4">
+      <h2 class="text-2xl font-bold">My Tasks</h2>
+      <button onclick="logout()" 
+        class="bg-red-500 text-white px-3 py-1 rounded">
+        Logout
+      </button>
+    </div>
+
+    <input id="taskInput" type="text"
+      placeholder="Enter task"
+      class="w-full mb-3 p-2 border rounded" />
+
+    <button onclick="addTask()"
+      class="bg-blue-500 text-white p-2 rounded w-full">
+      Add Task
+    </button>
+
+    <div id="tasks" class="mt-6"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
